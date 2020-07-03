@@ -12,7 +12,7 @@ A quick recap from the readme, running a specific planning examples entails two 
 
 # Table
 
-See [this spreadsheet](https://docs.google.com/spreadsheets/d/1stQlRhBhPN7oWiNFP_NP_y2UuipUJ-9rYIfIOLDluFg/edit?usp=sharing). (Should I create a table here on the wiki?)
+See [this spreadsheet](https://docs.google.com/spreadsheets/d/1stQlRhBhPN7oWiNFP_NP_y2UuipUJ-9rYIfIOLDluFg/edit?usp=sharing), it is not finished yet. (Should I create a table here on the wiki?)
 
 # Images and gifs
 
