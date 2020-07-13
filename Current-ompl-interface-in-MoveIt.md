@@ -22,7 +22,7 @@ A call to this method goes through quite some layers.
 
 - `PlannerManager::getPlanningContext` calls `OMPLInterface::getPlanningContext`.
 - Which calls `PlanningContextManager::getPlanningContext`.
-- Which does some work and calls another version of `PlanningContextManager::getPlanningContext`, after which some work work is done on this context.
+- Which does some work and calls another version of `PlanningContextManager::getPlanningContext`, after which some work is done on this context.
 
 ## General notes
 The long standing pose model issue is mentioned in [planning_context_manager.cpp](https://github.com/ros-planning/moveit/blob/d6666a9aee734acd1891a43657cf162c9ca4e9b7/moveit_planners/ompl/ompl_interface/src/planning_context_manager.cpp#L477).
