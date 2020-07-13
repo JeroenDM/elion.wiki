@@ -16,6 +16,8 @@ The priorities lead to the following state-space selection process:
 
 ![state space selection](https://docs.google.com/drawings/d/e/2PACX-1vQuLVVlHq7yeqGBehsiYpE3spPuYkTTSajS_rChITmUQ3W9EL7kVXngDpPSHJcTjgI-TOdBpbxQK0CZ/pub?w=1364&h=1048)
 
+All of the above could be replaced by a simpler if-else statement. Do we really need the flexibility of this priority?
+
 ## PlannerManager::getPlanningContext
 
 A call to this method goes through quite some layers.
@@ -23,8 +25,6 @@ A call to this method goes through quite some layers.
 - `PlannerManager::getPlanningContext` calls `OMPLInterface::getPlanningContext`.
 - Which calls `PlanningContextManager::getPlanningContext`.
 - Which does some work and calls another version of `PlanningContextManager::getPlanningContext`, after which some work is done on this context.
-
-All of the above could be replaced by a simpler if-else statement. Do we really need the flexibility of this priority?
 
 ## General notes
 The long standing pose model issue is mentioned in [planning_context_manager.cpp](https://github.com/ros-planning/moveit/blob/d6666a9aee734acd1891a43657cf162c9ca4e9b7/moveit_planners/ompl/ompl_interface/src/planning_context_manager.cpp#L477).
