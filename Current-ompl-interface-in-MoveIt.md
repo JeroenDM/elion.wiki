@@ -24,6 +24,8 @@ A call to this method goes through quite some layers.
 - Which calls `PlanningContextManager::getPlanningContext`.
 - Which does some work and calls another version of `PlanningContextManager::getPlanningContext`, after which some work is done on this context.
 
+All of the above could be replaced by a simpler if-else statement. Do we really need the flexibility of this priority?
+
 ## General notes
 The long standing pose model issue is mentioned in [planning_context_manager.cpp](https://github.com/ros-planning/moveit/blob/d6666a9aee734acd1891a43657cf162c9ca4e9b7/moveit_planners/ompl/ompl_interface/src/planning_context_manager.cpp#L477).
 
@@ -34,5 +36,3 @@ It should be possible to use the same simple setup pointer for constrained plann
 What is the state tag used for (related to the `tag_snap_to_segment_`).
 
 Why not inherit from `RealVectorStateSpace` instead of `StateSpace` to avoid code duplication?
-
-All of the above could be replaced by a simpler if-else statement. Do we really need the flexibility of this priority?
