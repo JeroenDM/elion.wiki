@@ -13,6 +13,7 @@ The priority values and selection process is shown below:
 ![state space priority](https://docs.google.com/drawings/d/e/2PACX-1vRz0ttXFM2U1ef3WedCRPWVQGbyu2WbEHA3VnzGu-N6TJsR9XYn0aMn3nlv3MUuQdOR-a0Nv644S6Mg/pub?w=576&h=245)
 
 The priorities lead to the following state-space selection process:
+
 ![state space selection](https://docs.google.com/drawings/d/e/2PACX-1vQuLVVlHq7yeqGBehsiYpE3spPuYkTTSajS_rChITmUQ3W9EL7kVXngDpPSHJcTjgI-TOdBpbxQK0CZ/pub?w=451&h=282)
 
 ## PlannerManager::getPlanningContext
